@@ -11,4 +11,4 @@ And below are new features features by the main modification of REMINA GDPS... (
 ## Text Object Extensions
 | <img width="740" height="240" alt="image" src="https://github.com/user-attachments/assets/c2d70da9-28a4-4a0a-a24d-d903ded6f44a" /> | "You can turn this label to IMAGE!<br>Just put here texture/frame name or image url."<br><br>True. For example: `GJ_square01.png`, `exMark_001.png`, `https://i.pinimg.com/736x/61/bb/16/61bb16624a8def3a382f43449d7606f7.jpg` |
 | -- | -- |
-| <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/7da6d782-30da-4dc9-8729-0899a5155d65" /> <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/677540d0-45c6-4c6d-9f3c-c13ed39b7a02" /> | wrap was fixed btw |
+| <img width="190" height="190" alt="image" src="https://github.com/user-attachments/assets/7da6d782-30da-4dc9-8729-0899a5155d65" /> <img width="190" height="190" alt="image" src="https://github.com/user-attachments/assets/677540d0-45c6-4c6d-9f3c-c13ed39b7a02" /> | wrap was fixed btw |
