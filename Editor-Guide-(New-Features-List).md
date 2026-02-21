@@ -1,4 +1,3 @@
-Firstly, Geometry Dash Editor Guide:<br>
-https://www.robtopgames.com/files/GDEditor.pdf
-
+### Firstly, Geometry Dash Editor Guide:<br>https://www.robtopgames.com/files/GDEditor.pdf
+And next is new features by REMINA's main mod...
 # Keybind Events Extension
