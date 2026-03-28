@@ -2,6 +2,10 @@
 
 And below are new features features by the main modification of REMINA GDPS... (that you may overlook)
 
+## Hide/Show player
+Enable "No Effects" (Edit Group -> Extra -> Checkbox labeled "No Effects")
+to hide only icon but not player effects
+
 ## Keybind Events Extension
 | <img width="469" height="190" alt="image" src="https://github.com/user-attachments/assets/f58924c1-4a2f-4f70-a902-6593ca42c68a" /> | Yea, default event link trigger got extension of event IDs that related to cocos2d-x keyboard codes.<br><br>That's means you can bind keys like `Q`, `E`, `T`, `Tab` and others to Group ID activate and stuff. |
 | -- | -- |
